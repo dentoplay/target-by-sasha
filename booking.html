@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2049f5" />
+    <meta name="robots" content="noindex" />
+    <title>Запись на звонок — Target By Sasha</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/booking.css" />
+  </head>
+  <body>
+    <header class="bk-nav">
+      <a class="bk-brand" href="./">Target By Sasha<span>.</span></a>
+      <a class="bk-back" href="./#start">← На сайт</a>
+    </header>
+
+    <main class="bk-shell">
+      <section class="bk-intro">
+        <span class="bk-badge">ТЕСТОВАЯ НЕДЕЛЯ · 200&nbsp;₪</span>
+        <h1>Выберите время<br /><em>для звонка.</em></h1>
+        <p>
+          15 минут по телефону: расскажете о бизнесе, я скажу, как запустим
+          тест и сколько примерно будет стоить обращение. Ни к чему не обязывает.
+        </p>
+        <ul class="bk-points">
+          <li><b>15 минут</b> по телефону или WhatsApp</li>
+          <li><b>Бесплатно</b> — платите только за тестовую неделю, если решите начать</li>
+          <li><b>Время израильское</b> · вс–чт 10:00–19:00, пт до 13:00</li>
+        </ul>
+      </section>
+
+      <form class="bk-card" id="bookForm" novalidate>
+        <div class="bk-step">
+          <div class="bk-label"><span>1</span> День</div>
+          <div class="bk-days" id="days" role="radiogroup" aria-label="Выбор дня"></div>
+        </div>
+
+        <div class="bk-step">
+          <div class="bk-label"><span>2</span> Время</div>
+          <div class="bk-times" id="times" role="radiogroup" aria-label="Выбор времени">
+            <p class="bk-hint">Сначала выберите день</p>
+          </div>
+        </div>
+
+        <div class="bk-step">
+          <div class="bk-label"><span>3</span> Контакты</div>
+          <div class="bk-fields">
+            <label>Имя<input id="name" name="name" autocomplete="name" required maxlength="80" /></label>
+            <label>Телефон<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+972 5X XXX XXXX" required maxlength="30" /></label>
+            <label class="bk-wide">Ниша / чем занимаетесь<input id="niche" name="niche" maxlength="120" placeholder="Например: салон красоты, Хайфа" /></label>
+            <label class="bk-trap" aria-hidden="true">Не заполняйте<input id="website" name="website" tabindex="-1" autocomplete="off" /></label>
+          </div>
+        </div>
+
+        <div class="bk-summary" id="summary">Выберите день и время</div>
+        <button class="bk-submit" id="submit" type="submit" disabled>Записаться на звонок <span>↗</span></button>
+        <p class="bk-status" id="status" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="bk-done" id="done" hidden>
+        <div class="bk-check">✓</div>
+        <h2>Готово, вы записаны.</h2>
+        <p id="doneText"></p>
+        <p class="bk-muted">Если планы поменяются — напишите в <a href="https://t.me/Sanya_Target">Telegram</a> или <a href="https://wa.me/972552597599">WhatsApp</a>.</p>
+        <a class="bk-submit" href="./">Вернуться на сайт <span>↗</span></a>
+      </section>
+    </main>
+    <script type="module" src="./src/booking.ts"></script>
+  </body>
+</html>

@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
+import { resolve } from 'node:path';
 
 export default defineConfig({
   base: './',
@@ -8,6 +9,10 @@ export default defineConfig({
       process.env.APPDEPLOY_VITE_SOURCEMAP === 'hidden' ? 'hidden' : false,
     rollupOptions: {
       maxParallelFileOps: 128,
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        booking: resolve(__dirname, 'booking.html'),
+      },
     },
   },
 });
