@@ -52,10 +52,6 @@ body{background:var(--paper);color:var(--ink);overflow-x:hidden}::selection{back
   animation: hero-light-drift 14s ease-in-out infinite alternate;
 }
 
-.intro-active .hero::after {
-  animation-play-state: paused;
-}
-
 @keyframes hero-light-drift {
   from {
     transform: translate(-9%, -5%) scale(.93);
