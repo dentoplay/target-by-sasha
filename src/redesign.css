@@ -127,3 +127,6 @@ body{background:var(--paper);color:var(--ink);overflow-x:hidden}::selection{back
 .contact-actions + .contact-footer {
   margin-top: clamp(30px, 4vw, 54px);
 }
+
+@media(min-width:1101px){.start-section .steps{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:620px){.contact-panel h2{font-size:34px;letter-spacing:-1.6px;margin-bottom:18px}}
