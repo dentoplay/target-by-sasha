@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b1014" />
+    <meta name="theme-color" content="#1f3dff" />
     <meta
       name="description"
-      content="Саша — таргетолог в Израиле. Настраиваю рекламу в Facebook и Instagram для бизнеса. Пять кейсов Meta Ads с бюджетами, результатами и контактами."
+      content="Саша — таргетолог в Израиле. Настраиваю рекламу в Facebook и Instagram для бизнеса. Кейсы с бюджетами и ценой обращения, отзывы, цены и запись на бесплатный созвон."
     />
     <title>Таргетолог в Израиле — Саша | Target By Sasha</title>
     <link rel="canonical" href="https://targetbysasha.com/" />
@@ -16,410 +16,208 @@
     <meta property="og:url" content="https://targetbysasha.com/" />
     <meta property="og:site_name" content="Target By Sasha" />
     <meta property="og:title" content="Target By Sasha — таргетолог в Израиле" />
-    <meta property="og:description" content="Таргетированная реклама в Facebook и Instagram. Пять кейсов Meta Ads с бюджетами и результатами." />
+    <meta property="og:description" content="Таргетированная реклама в Facebook и Instagram. Кейсы с бюджетами и ценой обращения." />
     <meta property="og:image" content="https://targetbysasha.com/link-preview.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Target By Sasha — таргетолог в Израиле" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./src/styles.css" />
-    <link rel="stylesheet" href="./src/redesign.css" />
-    <link rel="stylesheet" href="./src/cases.css" />
+    <link rel="stylesheet" href="./src/site.css" />
   </head>
   <body>
-    <div id="app">
-      <header class="nav shell">
-        <a class="brand" href="#top"
-          ><span class="brand-mark" style="font-size:20px;letter-spacing:-.5px">Target By Sasha<span>.</span></span
-          ><span class="brand-sub">PERFORMANCE<br />MARKETING</span></a
-        >
-        <nav class="nav-links" aria-label="Основная навигация">
-          <a href="#cases">Кейсы</a><a href="#about">Обо мне</a
-          ><a href="#process">Подход</a>
+    <div class="hero" id="top">
+      <header class="wrap nav">
+        <a class="brand" href="#top">Target By Sasha</a>
+        <nav aria-label="Основная навигация">
+          <a href="#cases">Кейсы</a><a href="#reviews">Отзывы</a><a href="#price">Цена</a><a href="#faq">Вопросы</a>
         </nav>
-        <a href="#contact" class="nav-cta">Связаться <span>↗</span></a>
+        <a class="nav-wa" href="https://wa.me/972552597599?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A1%D0%B0%D1%88%D0%B0!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%83.">WhatsApp</a>
       </header>
-      <main id="top">
-        <section class="hero shell">
-          <div class="hero-copy">
-            <div class="eyebrow">
-              <span class="green-dot"></span> БЕРУ НОВЫХ КЛИЕНТОВ · ПРОБНАЯ НЕДЕЛЯ ЗА&nbsp;200&nbsp;₪
-            </div>
-            <h1>
-              Не просто показы.<br /><em>Реальные обращения<span>.</span></em>
-            </h1>
-            <p class="hero-description">
-              Я Саша, таргетолог в Израиле. Настраиваю рекламу в Instagram и Facebook, которая приводит обращения в директ и WhatsApp, а не просто лайки. Ниже — реальные кампании, бюджеты и цены за обращение.
-            </p>
-            <div class="hero-actions">
-              <a class="btn-primary" href="./booking.html"
-                >Начать с пробной недели <span>↗</span></a
-              ><a class="btn-quiet" href="#cases"
-                >Смотреть кейсы <span>↓</span></a
-              >
-            </div>
-            <div class="hero-meta">
-              <span><span class="meta-symbol">✳</span> META ADS</span
-              ><span>ИЗРАИЛЬ · МЕЖДУНАРОДНЫЕ ПРОЕКТЫ</span>
-            </div>
+      <section class="wrap hero-grid">
+        <div>
+          <h1>Реклама, после которой вам пишут</h1>
+          <p class="lead">Я Саша, таргетолог в Израиле. На бесплатном созвоне разберу ваш бизнес и покажу, как запустил бы рекламу в Instagram и Facebook. План останется у вас, даже если не начнём работать.</p>
+          <div class="cta">
+            <a class="btn lime" href="./booking.html">Разобрать мою рекламу</a>
+            <span>15 минут в Zoom, бесплатно</span>
           </div>
-                    <div class="hero-showcase" aria-label="Примеры рекламных кейсов">
-            <figure><img width="768" height="768" decoding="async" fetchpriority="high" src="/resources/moving-01.webp" alt="Кейс перевозок — 879 переписок" /><figcaption>01 / ПЕРЕВОЗКИ · 879 ПЕРЕПИСОК</figcaption></figure>
-            <figure><img width="768" height="768" decoding="async" src="/resources/dental-01.webp" alt="Кейс стоматологии — 26 обращений" /><figcaption>02 / СТОМАТОЛОГИЯ · 26 ОБРАЩЕНИЙ</figcaption></figure>
-            <div class="hero-stamp">РЕАЛЬНЫЕ КАМПАНИИ<strong>META ADS ↗</strong></div>
-          </div>
-        </section>
-        <section class="numbers-band">
-          <div class="shell numbers-inner">
-            <div>
-              <strong data-count="879">879</strong><span>обращений за 6–7 месяцев (перевозки)</span>
-            </div>
-            <div>
-              <strong data-count="4.20" data-suffix=" ₪">4,20 ₪</strong><span>за обращение (туры по Европе)</span>
-            </div>
-            <div>
-              <strong data-count="13.12" data-suffix=" ₪">13,12 ₪</strong><span>за обращение (стоматология)</span>
-            </div>
-            <div class="numbers-note">
-              Показатели отдельных кампаний, а не усреднённые результаты всех
-              проектов.
-            </div>
-          </div>
-        </section>
-        <section class="cases-section shell" id="cases">
-          <div class="section-top">
-            <div>
-              <div class="section-kicker">01 / ПОРТФОЛИО</div>
-              <h2>Кейсы, которые<br /><em>говорят цифрами.</em></h2>
-            </div>
-            <p>
-              Разные ниши, аудитории и задачи. Есть кейсы с подтверждёнными результатами и примеры рекламных проектов без опубликованных метрик.
-            </p>
-          </div>
-          <div class="filters" role="group" aria-label="Фильтр проектов">
-            <button type="button" class="filter active" data-filter="all">
-              Все проекты <span>04</span></button
-            ><button type="button" class="filter" data-filter="local">
-              Локальный бизнес</button
-            ><button type="button" class="filter" data-filter="international">
-              Международные
-            </button>
-          </div>
-          <div class="case-carousel" aria-label="Карусель кейсов" hidden>
-            <div class="case-stage"></div>
-            <div class="case-navigation">
-              <button type="button" class="case-arrow" data-step="-1" aria-label="Предыдущий кейс">←</button>
-              <div class="case-dots" aria-label="Выбор кейса"></div>
-              <button type="button" class="case-arrow" data-step="1" aria-label="Следующий кейс">→</button>
-            </div>
-            <p class="sr-only" aria-live="polite" aria-atomic="true"></p>
-          </div>
-          <dialog class="case-dialog" aria-label="Подробности кейса">
-            <form method="dialog" class="case-dialog-bar">
-              <button type="submit" aria-label="Закрыть кейс" autofocus>×</button>
-            </form>
-          </dialog>
-          <div class="case-grid">
-            <article class="case featured" data-category="local">
-              <div class="moving-case-cover" style="width:100%;background:#eaf3fb">
-                <img width="768" height="768" decoding="async" loading="lazy"
-                  class="case-uploaded-cover"
-                  src="/resources/moving-01.webp"
-                  alt="Кейс перевозок по Израилю: 879 переписок за 6–7 месяцев"
-                  style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain"
-                />
-              </div>
-
-              <div class="case-content">
-                <div class="case-tags">
-                  <span>ПЕРЕВОЗКИ</span><span>ИЗРАИЛЬ</span
-                  ><span>META ADS</span>
-                </div>
-                <h3>Перевозки:<br />от заявки до клиента</h3>
-                <p>
-                  Рекламные кампании по перевозкам по всему Израилю. За 6–7 месяцев реклама принесла 879 начатых переписок при бюджете 17 030,59 ₪. Работа с русскоязычной и ивритоязычной аудиторией, креативами и оптимизацией.
-                </p>
-                <div class="case-stats">
-                  <div><strong>879</strong><small>переписок</small></div>
-                  <div><strong>19,37 ₪</strong><small>за обращение</small></div>
-                  <div><strong>6–7 месяцев</strong><small>период</small></div>
-                  <div><strong>40%</strong><small>конверсия в клиента*</small></div>
-                </div>
-                <button type="button" class="case-more" aria-expanded="false">
-                  Подробнее о кейсе <span>↗</span>
-                </button>
-                <div class="case-details" hidden>
-                  <p>
-                    <b>Задача:</b> привлечение обращений на услуги перевозок в
-                    Израиле.
-                  </p>
-                  <p>
-                    <b>Что делал:</b> подготовка креативов на русском и иврите,
-                    настройка и ведение кампаний Meta Ads, отслеживание входящих
-                    заявок, изменения по результатам.
-                  </p>
-                  <p>
-                    <b>Итог:</b> 879 начатых переписок за 6–7 месяцев; потрачено 17 030,59 ₪, средняя цена переписки 19,37 ₪. Охват — 88 157, показы — 420 958. По данным клиента, около 40% переписок завершались заказами.
-                  </p>
-                  <p class="footnote">
-                    *Конверсия в клиента 40% указана по обратной связи заказчика, не подтверждена метрикой Meta Ads Manager.
-                  </p>
-                  <div class="moving-proof" aria-label="Подтверждение результатов" style="display:grid;gap:16px;margin-top:22px">
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/moving-03.webp" alt="Слайд с результатами: 879 переписок, 19,37 ₪ за переписку" loading="lazy" style="width:100%;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Результаты рекламной кампании</figcaption></figure>
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/moving-04.webp" alt="Скриншот из реального рекламного кабинета Meta Ads Manager" loading="lazy" style="width:100%;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Подтверждение из Meta Ads Manager</figcaption></figure>
-                  </div>
-                </div>
-              </div>
-            </article>
-            <article class="case" data-category="local">
-              <div class="dental-case-cover" style="width:100%;background:#eef6ff">
-                <img width="768" height="768" decoding="async" loading="lazy" src="/resources/dental-01.webp" alt="Кейс стоматологии: 26 переписок за 14 дней" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain" />
-              </div>
-              <div class="case-content">
-                <div class="case-tags">
-                  <span>СТОМАТОЛОГИЯ</span><span>ИЗРАИЛЬ</span><span>ТЕСТОВЫЙ ЗАПУСК</span>
-                </div>
-                <h3>Стоматология: 26 обращений за 14 дней</h3>
-                <p>
-                  Продвижение стоматологии в Тель-Авиве через Instagram и Facebook Ads. Кампания на переписки, понятные креативы и оптимизация по стоимости обращения.
-                </p>
-                <div class="case-stats">
-                  <div><strong>26</strong><small>переписок</small></div>
-                  <div><strong>13,12 ₪</strong><small>за обращение</small></div>
-                  <div><strong>341,22 ₪</strong><small>расходы</small></div>
-                  <div><strong>14 дней</strong><small>период</small></div>
-                </div>
-                <button type="button" class="case-more" aria-expanded="false">
-                  Подробнее о кейсе <span>↗</span>
-                </button>
-                <div class="case-details" hidden>
-                  <p>
-                    <b>Задача:</b> получать целевые обращения в стоматологию в Тель-Авиве.
-                  </p>
-                  <p>
-                    <b>Решение:</b> реклама на переписки в Instagram / Facebook, разработка понятных креативов и оптимизация в процессе работы.
-                  </p>
-                  <p>
-                    <b>Результат:</b> 26 начатых переписок за 14 дней. Расходы — 341,22 ₪; стоимость переписки — 13,12 ₪. По отзыву заказчика, уже в первые недели начали приходить новые клиенты.
-                  </p>
-                  <p class="footnote">26 переписок — показатель Meta Ads; количество оплаченных приёмов отдельно не подтверждалось.</p>
-                  <div class="dental-proof" aria-label="Слайды кейса стоматологии" style="display:grid;gap:16px;margin-top:22px">
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/dental-02.webp" alt="Задача и решение стоматологического кейса" loading="lazy" style="width:100%;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Задача и рекламная стратегия</figcaption></figure>
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/dental-03.webp" alt="Отзыв клиента стоматологии" loading="lazy" style="width:100%;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Отзыв заказчика</figcaption></figure>
-                  </div>
-                </div>
-              </div>
-            </article>
-            <article class="case" data-category="local">
-              <div class="beauty-cover" style="width:100%;background:#f6e9d9;position:relative">
-                <img width="768" height="768" decoding="async" loading="lazy" src="/resources/beauty-01.webp" alt="Beauty-кейс: 33 сообщения за 1,5 недели" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain" />
-              </div>
-              <div class="case-content">
-                <div class="case-tags">
-                  <span>BEAUTY & WELLNESS</span><span>ИЗРАИЛЬ</span><span>ТЕСТОВЫЙ ЗАПУСК</span>
-                </div>
-                <h3>Beauty: 33 обращения за 1,5 недели</h3>
-                <p>
-                  Продвижение бьюти-салона в Израиле. Реклама на переписки, подбор аудитории и креативов, оптимизация стоимости обращения.
-                </p>
-                <div class="case-stats">
-                  <div><strong>33</strong><small>обращения</small></div>
-                  <div><strong>8,73 ₪</strong><small>за обращение</small></div>
-                  <div><strong>288,12 ₪</strong><small>расходы</small></div>
-                  <div><strong>1,5 недели</strong><small>период</small></div>
-                </div>
-                <button type="button" class="case-more" aria-expanded="false">
-                  Подробнее о кейсе <span>↗</span>
-                </button>
-                <div class="case-details" hidden>
-                  <p><b>Задача:</b> привлечь обращения на услуги бьюти-салона через Meta Ads.</p>
-                  <p><b>Что делал:</b> настроил кампанию на переписки, подобрал аудитории, подготовил креативы и оптимизировал стоимость обращений.</p>
-                  <p><b>Результат:</b> 33 начатые переписки за 1,5 недели при расходах 288,12 ₪. Средняя цена переписки — 8,73 ₪. По данным клиента, около половины обращений удалось перевести в запись.</p>
-                  <p class="footnote">Доля закрытых обращений основана на обратной связи заказчика и не является метрикой Ads Manager.</p>
-                  <div class="beauty-proof" style="margin-top:20px">
-                    <img width="1254" height="1254" decoding="async" loading="lazy" src="/resources/beauty-02.webp" alt="Beauty-кейс: результаты и рекламная работа" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px" />
-                  </div>
-                </div>
-              </div>
-            </article>
-            <article class="case" data-category="international" id="travel-case">
-              <div class="travel-case-cover" style="width:100%;background:#eaf3fb">
-                <img width="768" height="768" decoding="async" src="/resources/travel-01.webp" alt="Туры по Европе — 213 обращений по 4,20 ₪ за переписку" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain" />
-              </div>
-              <div class="case-content">
-                <div class="case-tags"><span>ТУРИЗМ</span><span>АВТОРСКИЕ ТУРЫ</span><span>META ADS</span></div>
-                <h3>Туры по Европе: 213 обращений</h3>
-                <p>Рекламная кампания авторских путешествий из Израиля по Европе. В одном из направлений Meta Ads принёс 213 начатых переписок при расходах 893,54 ₪.</p>
-                <div class="case-stats">
-                  <div><strong>213</strong><small>переписок в кампании</small></div>
-                  <div><strong>4,20 ₪</strong><small>за обращение</small></div>
-                  <div><strong>893,54 ₪</strong><small>расходы кампании</small></div>
-                  <div><strong>30%*</strong><small>конверсия по данным клиента</small></div>
-                </div>
-                <button type="button" class="case-more" aria-expanded="false">Подробнее о кейсе <span>↗</span></button>
-                <div class="case-details" hidden>
-                  <p><b>Задача:</b> привлекать обращения на авторские туры по Европе среди аудитории в Израиле.</p>
-                  <p><b>Работа:</b> подготовка креативов, сообщений и предложений для различных маршрутов, тесты кампаний и анализ стоимости обращения.</p>
-                  <p><b>Результат одной кампании:</b> 213 начатых переписок за 893,54 ₪ при средней стоимости обращения 4,20 ₪. Также проводились кампании по Молдове, Болгарии, Финляндии и другим маршрутам.</p>
-                  <p><b>Отзыв клиента:</b> за несколько месяцев удалось набрать клиентов и забронировать туры на несколько месяцев вперёд; заказчик доволен сотрудничеством.</p>
-                  <p class="footnote">*Конверсия 30% указана со слов заказчика; рекламный кабинет фиксирует обращения, а не оплаченные бронирования. Показатели 213 / 4,20 ₪ / 893,54 ₪ относятся к одной конкретной кампании.</p>
-                  <div class="travel-proof" aria-label="Дополнительные фото кейса" style="display:grid;gap:16px;margin-top:22px">
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/travel-02.webp" alt="Статистика других туров из портфолио" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Другие кампании</figcaption></figure>
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/travel-03.webp" alt="Скриншот статистики Meta Ads Manager" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Данные рекламного кабинета</figcaption></figure>
-                    <figure style="margin:0"><img width="1254" height="1254" decoding="async" src="/resources/travel-04.webp" alt="Отзыв клиента о продвижении туров" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:10px" /><figcaption style="font-size:11px;color:#a7bdb3;padding-top:7px">Отзыв клиента и конверсия</figcaption></figure>
-                  </div>
-                </div>
-              </div>
-            </article>
-          </div>
-          <div class="case-disclaimer">
-            Данные основаны на результатах отдельных кампаний и обратной связи
-            клиентов. Скриншоты рекламных кабинетов и полная статистика могут
-            быть добавлены после согласования.
-          </div>
-        </section>
-        <section class="about-section" id="about">
-          <div class="shell about-grid">
-            <div>
-              <div class="section-kicker">02 / ОБО МНЕ</div>
-              <h2>
-                Не просто<br />запустить рекламу.<br /><em
-                  >Понять, что работает.</em
-                >
-              </h2>
-            </div>
-            <div class="about-right">
-              <p>
-                Я Саша, специалист по таргетированной рекламе Meta
-                Ads из Израиля. Работаю с локальными бизнесами и проектами на
-                международную аудиторию.
-              </p>
-              <p>
-                Для меня важны не красивые отчёты ради отчётов, а понятная
-                связка: кому показываем рекламу, что предлагаем, сколько стоит
-                обращение и что происходит с ним дальше.
-              </p>
-              <div class="skill-list">
-                <span>Meta Ads Manager</span><span>Анализ аудиторий</span
-                ><span>Креативы и офферы</span><span>Лидогенерация</span
-                ><span>Тестирование гипотез</span
-                ><span>Оптимизация кампаний</span>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="process-section shell" id="process">
-          <div class="section-kicker">03 / МОЙ ПОДХОД</div>
-          <div class="section-top process-heading">
-            <h2>От гипотезы<br /><em>к понятным цифрам.</em></h2>
-            <p>
-              Работаю системно — от первого анализа до оптимизации по реальным
-              обращениям.
-            </p>
-          </div>
-          <div class="steps">
-            <div>
-              <span>01</span>
-              <h3>Разбираюсь в задаче</h3>
-              <p>
-                Изучаю услугу, аудиторию, географию и то, какое обращение
-                считается целевым.
-              </p>
-            </div>
-            <div>
-              <span>02</span>
-              <h3>Тестирую связки</h3>
-              <p>
-                Запускаю разные креативы, аудитории и предложения, чтобы найти
-                рабочие варианты.
-              </p>
-            </div>
-            <div>
-              <span>03</span>
-              <h3>Смотрю глубже клика</h3>
-              <p>
-                Проверяю не только CTR и цену лида, но и качество входящих
-                обращений.
-              </p>
-            </div>
-            <div>
-              <span>04</span>
-              <h3>Улучшаю результат</h3>
-              <p>
-                Отключаю слабые гипотезы, усиливаю перспективные и делаю выводы
-                для следующего теста.
-              </p>
-            </div>
-          </div>
-        </section>
-        <section class="start-section shell" id="start">
-          <div class="offer-panel">
-            <div class="offer-head">
-              <div>
-                <div class="section-kicker">04 / КАК НАЧАТЬ</div>
-                <h2>Сначала тест.<br /><em>Потом решение.</em></h2>
-              </div>
-              <p>
-                Не нужно сразу платить за месяц. Сначала посмотрите на первые
-                обращения и их цену — и только потом решайте.
-              </p>
-            </div>
-            <ol class="offer-steps">
-              <li class="offer-step offer-step--main">
-                <span class="offer-badge">СТАРТ ЗДЕСЬ</span>
-                <span class="offer-num">01 · ТЕСТОВАЯ НЕДЕЛЯ</span>
-                <strong class="offer-price">200<small>&nbsp;₪</small></strong>
-                <p>Разбираю нишу, запускаю рекламу и показываю первые обращения и&nbsp;их стоимость.</p>
-              </li>
-              <li class="offer-step">
-                <span class="offer-num">02 · РЕШЕНИЕ</span>
-                <strong class="offer-price">0<small>&nbsp;₪</small></strong>
-                <p>Не понравилось — расходимся. Без обязательств и&nbsp;неловких разговоров.</p>
-              </li>
-              <li class="offer-step">
-                <span class="offer-num">03 · ПРОДОЛЖАЕМ</span>
-                <strong class="offer-price">+1&nbsp;000<small>&nbsp;₪</small></strong>
-                <p>Доплата до конца первого месяца. Дальше ведение — 1&nbsp;200&nbsp;₪ в&nbsp;месяц.</p>
-              </li>
-            </ol>
-            <div class="offer-foot">
-              <a class="offer-cta" href="./booking.html">Хочу тестовую неделю <span>↗</span></a>
-              <span class="offer-note">Рекламный бюджет оплачивается отдельно, напрямую в Meta.</span>
-            </div>
-          </div>
-        </section>
-        <section class="contact-section shell" id="contact">
-          <div class="contact-panel">
-            <div class="section-kicker">05 / КОНТАКТ</div>
-            <h2>Посчитаем цену обращения<br /><em>в вашей нише.</em></h2>
-            <p>
-              Напишите, чем занимаетесь и в каком городе. Отвечу в течение дня
-              и скажу, с чего начать тест.
-            </p>
-            <div class="contact-actions">
-              <a class="contact-action contact-action--telegram" href="https://t.me/Sanya_Target">
-                Telegram <span aria-hidden="true">↗</span>
-              </a>
-              <a class="contact-action contact-action--whatsapp" href="https://wa.me/972552597599">
-                WhatsApp <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-            <div class="contact-footer">
-              <span>Саша · Meta Ads Specialist</span>
-            </div>
-          </div>
-        </section>
-      </main>
-      <footer class="footer shell">
-        <span>© 2026 TARGET BY SASHA</span><a href="#top">НАВЕРХ ↑</a
-        ><span>DESIGNED FOR PERFORMANCE.</span>
-      </footer>
+        </div>
+        <figure class="bubble">
+          <svg viewBox="0 0 360 290" role="img" aria-label="879 точек в форме сообщения: столько человек написали перевозчику из рекламы, около 40% из них заказали"><path class="w" style="--r:0" d="M1.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:1" d="M1.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 15a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:2" d="M1.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 25a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:3" d="M1.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 35a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:4" d="M1.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 45a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:5" d="M1.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 55a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:6" d="M1.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 65a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:7" d="M1.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 75a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:8" d="M1.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 85a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:9" d="M1.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 95a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:10" d="M1.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 105a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:11" d="M1.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 115a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:12" d="M1.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 125a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:13" d="M1.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 135a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="w" style="--r:14" d="M1.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:14" d="M231.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 145a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:15" d="M1.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 155a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:16" d="M1.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 165a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:17" d="M1.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 175a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:18" d="M1.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 185a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:19" d="M1.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 195a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:20" d="M1.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 205a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:21" d="M1.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 215a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:22" d="M1.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 225a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:23" d="M1.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M11.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M21.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M31.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M81.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M91.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M101.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M111.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M121.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M131.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M141.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M151.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M161.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M171.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M181.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M191.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M201.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M211.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M221.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M231.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M241.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M251.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M261.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M271.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M281.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M291.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M301.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M311.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M321.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M331.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M341.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M351.6 235a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:24" d="M31.6 245a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 245a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 245a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 245a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M71.6 245a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:25" d="M31.6 255a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 255a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 255a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M61.6 255a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:26" d="M31.6 265a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 265a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M51.6 265a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:27" d="M31.6 275a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0M41.6 275a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/><path class="l" style="--r:28" d="M31.6 285a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0-6.8 0"/></svg>
+          <figcaption>
+            <p><b>879 человек</b> написали перевозчику из рекламы за 6–7 месяцев. Одна точка — один человек.</p>
+            <p class="key"><i></i>Около 40% сделали заказ, по словам клиента</p>
+          </figcaption>
+        </figure>
+      </section>
     </div>
+
+    <main>
+      <section class="wrap block" id="cases">
+        <div class="title">
+          <h2>Сколько стоило одно обращение</h2>
+          <p>Обращение — это человек, который увидел рекламу и начал переписку с бизнесом.</p>
+        </div>
+        <div class="cases" tabindex="0" role="group" aria-label="Кейсы">
+            <article class="case">
+              <img src="/resources/moving-01.webp" width="768" height="768" loading="lazy" decoding="async" alt="Перевозки: 879 переписок, 19,37 ₪ за переписку" />
+              <h3>Перевозки по Израилю</h3>
+              <p>Бюджет 17&nbsp;030&nbsp;₪ за 6–7 месяцев. По&nbsp;словам клиента, заказ делали около 40% написавших.</p>
+              <button type="button" class="link" data-open="case-moving">Как это было</button>
+            </article>
+            <article class="case">
+              <img src="/resources/travel-01.webp" width="768" height="768" loading="lazy" decoding="async" alt="Туры по Европе: 213 обращений по 4,20 ₪" />
+              <h3>Авторские туры по Европе</h3>
+              <p>Бюджет 893&nbsp;₪ на одну кампанию. По&nbsp;словам клиента, около 30% написавших дошли до оплаты.</p>
+              <button type="button" class="link" data-open="case-travel">Как это было</button>
+            </article>
+            <article class="case">
+              <img src="/resources/dental-01.webp" width="768" height="768" loading="lazy" decoding="async" alt="Стоматология в Тель-Авиве: 26 обращений по 13,12 ₪" />
+              <h3>Стоматология, Тель-Авив</h3>
+              <p>Тестовый запуск на 341&nbsp;₪. Новые пациенты начали приходить в&nbsp;первые недели, говорит клиент.</p>
+              <button type="button" class="link" data-open="case-dental">Как это было</button>
+            </article>
+            <article class="case">
+              <img src="/resources/beauty-01.webp" width="768" height="768" loading="lazy" decoding="async" alt="Бьюти-салон: 33 обращения по 8,73 ₪" />
+              <h3>Бьюти-салон в Израиле</h3>
+              <p>Тестовый запуск на 288&nbsp;₪. По&nbsp;словам клиента, записалась примерно половина написавших.</p>
+              <button type="button" class="link" data-open="case-beauty">Как это было</button>
+            </article>
+        </div>
+      </section>
+
+      <section class="ink" id="proof">
+        <div class="wrap block proof">
+          <div>
+            <h2>Показываю все кампании, а не только лучшую</h2>
+            <p>Реклама туров у одного клиента. Девять кампаний на переписки, цена обращения отличается в четыре раза. Так и выглядит нормальная работа: пробуем, сравниваем, оставляем то, что дешевле.</p>
+            <dl>
+              <div><dt>обращений всего</dt><dd>777</dd></div>
+              <div><dt>в среднем за одно</dt><dd>4,81&nbsp;₪</dd></div>
+            </dl>
+          </div>
+          <div class="chart">
+            <div class="chart-head"><span>Кампания</span><span>Цена обращения</span><span>Обращений</span></div>
+            <ul>
+              <li><span class="n">Ближайшие путешествия</span><span class="track"><i style="width:24%"></i></span><b>2,70&nbsp;₪</b><span class="q">192</span></li>
+              <li><span class="n">Природные туры, август</span><span class="track"><i style="width:27%"></i></span><b>2,99&nbsp;₪</b><span class="q">49</span></li>
+              <li><span class="n">Европа, Рождество</span><span class="track"><i style="width:38%"></i></span><b>4,20&nbsp;₪</b><span class="q">213</span></li>
+              <li><span class="n">Финляндия, август</span><span class="track"><i style="width:39%"></i></span><b>4,37&nbsp;₪</b><span class="q">57</span></li>
+              <li><span class="n">Болгария, Банско</span><span class="track"><i style="width:51%"></i></span><b>5,75&nbsp;₪</b><span class="q">78</span></li>
+              <li><span class="n">Молдова, ноябрь</span><span class="track"><i style="width:62%"></i></span><b>6,98&nbsp;₪</b><span class="q">107</span></li>
+              <li><span class="n">Армения, октябрь</span><span class="track"><i style="width:62%"></i></span><b>6,98&nbsp;₪</b><span class="q">34</span></li>
+              <li><span class="n">Польша, 8 Марта</span><span class="track"><i style="width:94%"></i></span><b>10,50&nbsp;₪</b><span class="q">43</span></li>
+              <li><span class="n">Польша, август</span><span class="track"><i style="width:100%"></i></span><b>11,17&nbsp;₪</b><span class="q">4</span></li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <div class="scroll" tabindex="0" role="group" aria-label="Скриншот кабинета, прокручивается вбок"><img src="/resources/travel-ads-manager.webp" width="1600" height="338" loading="lazy" decoding="async" alt="Таблица кампаний из Meta Ads Manager: результат, охват, цена за результат и потраченная сумма" /></div>
+            <figcaption>Восемь из этих девяти кампаний в рекламном кабинете Meta.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="lime-bg" id="reviews">
+        <div class="wrap block">
+          <h2>Что говорят клиенты</h2>
+          <div class="reviews">
+            <blockquote>
+              <p>Обратились к Саше за рекламой, чтобы получить дополнительный поток заявок. Уже в первые недели начали приходить новые клиенты. Результатом довольны и планируем продолжать сотрудничество.</p>
+              <footer><b>Стоматология</b> Тель-Авив</footer>
+            </blockquote>
+            <blockquote>
+              <p>Большое спасибо за вашу работу! Работаем уже несколько месяцев, и за это время удалось набрать клиентов и закрыть туры на несколько месяцев вперёд. Очень довольны результатом, планируем и дальше продолжать сотрудничество!</p>
+              <footer><b>Авторские туры</b> по Европе</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap block" id="price">
+        <div class="title">
+          <h2>Сначала неделя, потом решение</h2>
+          <p>За месяц вперёд платить не нужно. Посмотрите на первые обращения и их цену, потом решайте.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>0&nbsp;₪</strong><h3>Созвон</h3><p>15 минут в Zoom. Рассказываете о бизнесе, я показываю план запуска.</p></li>
+          <li class="on"><strong>200&nbsp;₪</strong><h3>Тестовая неделя</h3><p>Запускаю рекламу и показываю первые обращения и их цену.</p></li>
+          <li><strong>1&nbsp;000&nbsp;₪</strong><h3>Остаток месяца</h3><p>Только если результат вас устроил. Не устроил — расходимся.</p></li>
+          <li><strong>1&nbsp;200&nbsp;₪</strong><h3>Каждый следующий месяц</h3><p>Веду кампании, меняю креативы, слежу за ценой обращения.</p></li>
+        </ol>
+        <div class="under"><a class="btn blue" href="./booking.html">Выбрать время созвона</a><p>Рекламный бюджет отдельно, вы платите его напрямую Meta.</p></div>
+      </section>
+
+      <section class="tint" id="faq">
+        <div class="wrap block faq">
+          <div>
+            <h2>Вопросы до старта</h2>
+            <p>Не нашли свой? Напишите, отвечу в течение дня.</p>
+            <a class="link" href="https://t.me/Sanya_Target">Спросить в Telegram</a>
+          </div>
+          <div>
+            <details open><summary>Сколько это стоит целиком?</summary><p>Созвон бесплатный. Тестовая неделя стоит 200&nbsp;₪. Если продолжаем, вы доплачиваете 1&nbsp;000&nbsp;₪ до конца первого месяца, дальше ведение стоит 1&nbsp;200&nbsp;₪ в месяц. Рекламный бюджет идёт отдельно, вы платите его напрямую Meta.</p></details>
+            <details><summary>Какой нужен рекламный бюджет?</summary><p>Зависит от ниши и города. Для ориентира: бьюти-салон потратил на тест 288&nbsp;₪ за полторы недели, стоматология 341&nbsp;₪ за две. Перевозки тратили в среднем около 2&nbsp;600&nbsp;₪ в месяц. Вашу цифру прикинем на созвоне.</p></details>
+            <details><summary>Вы гарантируете результат?</summary><p>Количество обращений не гарантирую. На него влияют ниша, цена, сезон и то, как быстро вы отвечаете людям. Поэтому начинаем с недели: вы видите реальную цену обращения и решаете по ней.</p></details>
+            <details><summary>Обращение — это уже клиент?</summary><p>Нет. Это человек, который увидел рекламу и написал вам. Клиентом его делают ваш ответ, цена и услуга. По словам заказчиков, в перевозках заказывали около 40% написавших, в турах оплачивали около 30%.</p></details>
+            <details><summary>Что, если за неделю ничего не сработает?</summary><p>Расходимся, доплачивать не нужно. Бюджет, который Meta уже потратила на показы, вернуть нельзя, поэтому на тест берём небольшую сумму.</p></details>
+            <details><summary>Куда приходят обращения?</summary><p>К вам: в WhatsApp или в директ Instagram. Отвечаете людям вы, потому что лучше знаете свою услугу и свободное время.</p></details>
+            <details><summary>Что нужно от меня для старта?</summary><p>Рассказать об услуге, ценах и городе. Если есть живые фото и видео работы, они помогут.</p></details>
+            <details><summary>На каких языках можно запустить рекламу?</summary><p>На русском и на иврите. Для перевозок я вёл рекламу на обоих языках.</p></details>
+            <details><summary>Кому это не подойдёт?</summary><p>Тем, у кого некому отвечать на сообщения. Реклама приведёт людей, но без быстрого ответа они уйдут к другим, и деньги пропадут.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final" id="contact">
+        <div class="wrap block">
+          <h2>Расскажите о бизнесе, я скажу, с чего начать</h2>
+          <p>15 минут в Zoom. Если увижу, что реклама вам сейчас не поможет, так и скажу.</p>
+          <div class="cta"><a class="btn lime" href="./booking.html">Выбрать время созвона</a><a class="btn ghost" href="https://wa.me/972552597599?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A1%D0%B0%D1%88%D0%B0!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%83.">WhatsApp</a><a class="btn ghost" href="https://t.me/Sanya_Target">Telegram</a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot"><div class="wrap"><span>© 2026 Target By Sasha</span><span>Показаны результаты отдельных кампаний. Ваши цифры могут отличаться.</span></div></footer>
+    <div class="bar" id="bar" inert><a class="btn blue" href="./booking.html">Выбрать время</a><a class="btn wa" href="https://wa.me/972552597599?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A1%D0%B0%D1%88%D0%B0!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%83.">WhatsApp</a></div>
+
+      <dialog class="sheet" id="case-moving" aria-label="Перевозки по Израилю">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Перевозки по Израилю</h2>
+        <p><b>Задача.</b> Обращения на перевозки по всему Израилю.</p>
+<p><b>Что делал.</b> Готовил креативы на русском и иврите, вёл кампании в Meta Ads, следил за входящими и менял рекламу по результатам.</p>
+<p><b>Итог.</b> 879 начатых переписок за 6–7 месяцев. Потрачено 17 030,59 ₪, переписка в среднем стоила 19,37 ₪. Охват 88 157, показы 420 958.</p>
+<p class="fine">40% заказов известны со слов клиента. В рекламном кабинете эта цифра не считается.</p>
+        <img src="/resources/moving-03.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Результаты кампании" />
+        <a class="btn blue" href="./booking.html">Разобрать мою рекламу</a>
+      </dialog>
+      <dialog class="sheet" id="case-travel" aria-label="Авторские туры по Европе">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Авторские туры по Европе</h2>
+        <p><b>Задача.</b> Обращения на авторские туры по Европе от людей из Израиля.</p>
+<p><b>Что делал.</b> Готовил креативы и предложения под разные маршруты, тестировал кампании, сравнивал цену обращения.</p>
+<p><b>Итог одной кампании.</b> 213 начатых переписок за 893,54 ₪, по 4,20 ₪ каждая.</p>
+<p class="fine">30% оплат известны со слов клиента. Кабинет фиксирует обращения, а не бронирования.</p>
+        <img src="/resources/travel-04.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Результаты и отзыв клиента" />
+        <a class="btn blue" href="./booking.html">Разобрать мою рекламу</a>
+      </dialog>
+      <dialog class="sheet" id="case-dental" aria-label="Стоматология, Тель-Авив">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Стоматология, Тель-Авив</h2>
+        <p><b>Задача.</b> Целевые обращения в стоматологию в Тель-Авиве.</p>
+<p><b>Что делал.</b> Рекламу на переписки в Instagram и Facebook, понятные креативы, оптимизацию по ходу работы.</p>
+<p><b>Итог.</b> 26 начатых переписок за 14 дней. Потрачено 341,22 ₪, переписка стоила 13,12 ₪.</p>
+<p class="fine">Количество оплаченных приёмов отдельно не подтверждалось.</p>
+        <img src="/resources/dental-02.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Задача и решение" /><img src="/resources/dental-03.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Отзыв клиента" />
+        <a class="btn blue" href="./booking.html">Разобрать мою рекламу</a>
+      </dialog>
+      <dialog class="sheet" id="case-beauty" aria-label="Бьюти-салон в Израиле">
+        <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+        <h2>Бьюти-салон в Израиле</h2>
+        <p><b>Задача.</b> Обращения на услуги бьюти-салона.</p>
+<p><b>Что делал.</b> Настроил рекламу на переписки, подобрал аудитории, подготовил креативы, снижал цену обращения.</p>
+<p><b>Итог.</b> 33 начатые переписки за 1,5 недели. Потрачено 288,12 ₪, переписка стоила 8,73 ₪.</p>
+<p class="fine">Доля записей известна со слов клиента. В рекламном кабинете она не считается.</p>
+        <img src="/resources/beauty-02.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Задача и решение" />
+        <a class="btn blue" href="./booking.html">Разобрать мою рекламу</a>
+      </dialog>
     <script type="module" src="./src/main.ts"></script>
   </body>
 </html>
