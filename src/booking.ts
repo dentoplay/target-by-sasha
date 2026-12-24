@@ -45,6 +45,9 @@ const days: Day[] = [];
 }
 
 let picked: { day?: Day; time?: number } = {};
+let channel = '';
+const channelsEl = $('channels');
+const CH_NAME: Record<string, string> = { telegram: 'Telegram', whatsapp: 'WhatsApp', email: 'почту' };
 
 const radio = (btn: HTMLButtonElement, group: HTMLElement) => {
   group.querySelectorAll('[role=radio]').forEach(b => b.setAttribute('aria-checked', String(b === btn)));
@@ -73,15 +76,28 @@ timesEl.addEventListener('click', e => {
   update();
 });
 
+channelsEl.addEventListener('click', e => {
+  const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.bk-ch');
+  if (!btn) return;
+  radio(btn, channelsEl);
+  channel = btn.dataset.ch!;
+  $('emailWrap').hidden = channel !== 'email';
+  if (channel === 'email') $<HTMLInputElement>('email').focus();
+  update();
+});
+
 const val = (id: string) => ($<HTMLInputElement>(id).value || '').trim();
 const phoneOk = () => val('phone').replace(/\D/g, '').length >= 9;
+const emailOk = () => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'));
 
 function update() {
   const { day, time } = picked;
   summary.textContent = day && time !== undefined
-    ? `📞 ${longDate.format(day.date)}, ${fmtTime(time)} (время Израиля)`
+    ? `📅 ${longDate.format(day.date)}, ${fmtTime(time)} (время Израиля)`
     : day ? 'Теперь выберите время' : 'Выберите день и время';
-  submit.disabled = !(day && time !== undefined && val('name') && phoneOk());
+  if (day && time !== undefined && !channel) summary.textContent += ' · выберите, куда прислать подтверждение';
+  if (channel === 'email' && !emailOk()) summary.textContent += ' · укажите email';
+  submit.disabled = !(day && time !== undefined && val('name') && phoneOk() && channel && (channel !== 'email' || emailOk()));
 }
 form.addEventListener('input', update);
 
@@ -97,18 +113,36 @@ form.addEventListener('submit', async e => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        name: val('name'), phone: val('phone'), niche: val('niche'), website: val('website'),
+        name: val('name'), phone: val('phone'), email: val('email'), niche: val('niche'), website: val('website'), channel,
         date: picked.day!.iso, time: fmtTime(picked.time!), when,
       }),
     });
     if (!res.ok) throw new Error(String(res.status));
     form.hidden = true;
-    $('doneText').textContent = `Позвоню ${dayMonth.format(picked.day!.date)} (${weekday.format(picked.day!.date)}) в ${fmtTime(picked.time!)} по израильскому времени на номер ${val('phone')}.`;
+    const d = picked.day!, t = picked.time!;
+    const whenShort = `${dayMonth.format(d.date)} (${weekday.format(d.date)}) в ${fmtTime(t)}`;
+    const msg = `Здравствуйте! Я ${val('name')}, записался(ась) на созвон ${whenShort} по израильскому времени. Пришлите, пожалуйста, ссылку на Zoom.`;
+    const confirmBtn = $<HTMLAnchorElement>('confirmBtn');
+    if (channel === 'email') {
+      $('doneText').textContent = `Созвон ${whenShort} по израильскому времени. Подтверждение и ссылку на Zoom пришлю на ${val('email')}.`;
+      confirmBtn.hidden = true;
+    } else {
+      $('doneText').textContent = `Созвон ${whenShort} по израильскому времени. Нажмите кнопку ниже и отправьте сообщение — в этот чат я пришлю подтверждение и ссылку на Zoom.`;
+      confirmBtn.href = channel === 'whatsapp'
+        ? `https://wa.me/972552597599?text=${encodeURIComponent(msg)}`
+        : `https://t.me/Sanya_Target?text=${encodeURIComponent(msg)}`;
+      confirmBtn.firstChild!.textContent = `Получить подтверждение в ${CH_NAME[channel]} `;
+    }
+    const stamp = (min: number) => `${d.iso.replace(/-/g, '')}T${pad(Math.floor(min / 60))}${pad(min % 60)}00`;
+    $<HTMLAnchorElement>('gcalBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+      + `&text=${encodeURIComponent('Созвон с Сашей (таргет) — Zoom')}`
+      + `&dates=${stamp(t)}/${stamp(t + 15)}&ctz=${encodeURIComponent(TZ)}`
+      + `&details=${encodeURIComponent('Ссылку на Zoom Саша пришлёт перед встречей.')}`;
     $('done').hidden = false;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   } catch {
     status.innerHTML = 'Не получилось отправить. Напишите, пожалуйста, в <a href="https://t.me/Sanya_Target">Telegram</a> или <a href="https://wa.me/972552597599">WhatsApp</a>.';
-    submit.firstChild!.textContent = 'Записаться на звонок ';
+    submit.firstChild!.textContent = 'Записаться на созвон ';
     update();
   }
 });
